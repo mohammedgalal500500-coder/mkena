@@ -98,6 +98,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo','Noto Sans Arabic
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="مكنة">
   <meta name="application-name" content="مكنة">
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{scope:'./',updateViaCache:'none'}).catch(function(){})}</script>
 </head>
 <body>
 <div class="wrap">
@@ -247,6 +248,5 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo','Noto Sans Arabic
   }
 })();
 </script>
-<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 </body>
 </html>

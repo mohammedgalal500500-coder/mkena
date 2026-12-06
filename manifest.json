@@ -4,13 +4,19 @@
   "description": "اعرف حالة ماكينات الصراف والفلوس اللي فيها قبل ما تنزل — نسخة تجريبية.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/mkena/",
+  "scope": "/mkena/",
   "display": "standalone",
   "orientation": "portrait",
   "theme_color": "#0b6b52",
   "background_color": "#ffffff",
   "icons": [
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "icons/icon-192.png",
       "sizes": "192x192",
@@ -29,5 +35,11 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "id": "/mkena/",
+  "prefer_related_applications": false,
+  "categories": [
+    "utilities",
+    "finance"
   ]
 }

@@ -254,6 +254,7 @@ section h2{margin:0 0 10px;font-size:15px;font-weight:800}
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="مكنة">
   <meta name="application-name" content="مكنة">
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{scope:'./',updateViaCache:'none'}).catch(function(){})}</script>
 </head>
 <body>
 <div class="wrap">
@@ -352,6 +353,5 @@ section h2{margin:0 0 10px;font-size:15px;font-weight:800}
 
   <p class="note2">صفحة منطقة داخل نسخة تجريبية — المحتوى والأسماء وهمية.<br>آخر تحديث للبيانات: 1:15 م.</p>
 </div>
-<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 </body>
 </html>
