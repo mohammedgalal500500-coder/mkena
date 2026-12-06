@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /plan.html
 
-Sitemap: __SITE_URL__/sitemap.xml
+Sitemap: https://mohammedgalal500500-coder.github.io/mkena/sitemap.xml

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>__SITE_URL__/index.html</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>__SITE_URL__/heliopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>__SITE_URL__/mohandessin.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>__SITE_URL__/sheikh-zayed.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>__SITE_URL__/senior.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>__SITE_URL__/courier.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>__SITE_URL__/order.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/index.html</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/heliopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/mohandessin.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/sheikh-zayed.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/senior.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/courier.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohammedgalal500500-coder.github.io/mkena/order.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 </urlset>
