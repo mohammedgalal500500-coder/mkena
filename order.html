@@ -89,6 +89,14 @@ h1{margin:0 0 8px;font-size:24px;font-weight:800;line-height:1.4;letter-spacing:
 .legend b{color:#1b2434;font-weight:800}
 .sim-note{display:block;font-size:10.5px;font-weight:700;color:#8a5a1e;margin-top:6px;text-align:center}
 </style>
+  <link rel="manifest" href="manifest.json">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="مكنة">
+  <meta name="application-name" content="مكنة">
 </head>
 <body>
 <div class="wrap">
@@ -268,5 +276,6 @@ h1{margin:0 0 8px;font-size:24px;font-weight:800;line-height:1.4;letter-spacing:
   show(m ? Math.min(4, Math.max(1, +m[1])) : 1);
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 </body>
 </html>
